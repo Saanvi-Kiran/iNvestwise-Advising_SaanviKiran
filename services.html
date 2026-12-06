@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services &amp; Transparent Fee Structure | iNvestwise Advising (iA)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <p>
+                Call or WhatsApp: <a href="tel:+919900194921">+91 9900194921</a> |
+                Email: <a href="mailto:kiranprabhu.dp@gmail.com">kiranprabhu.dp@gmail.com</a>
+            </p>
+            <p>
+                <span id="office-status" class="status-badge">Hours: Mon–Sat, 10:00 AM – 5:00 PM</span>
+            </p>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="./index.html" class="brand-box">
+                <img src="./images/iNvestwise logo.jpeg" alt="iNvestwise Advising Logo" class="nav-logo">
+                <div class="brand-text">
+                    <span class="brand-name">iNvestwise Advising</span>
+                    <span class="brand-tagline">Making sense of Money and Emotions</span>
+                </div>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-btn">Menu</button>
+
+            <nav id="nav-menu" class="nav-links">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Founder</a></li>
+                    <li><a href="./services.html" class="active">Services &amp; Fees</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Filterable 8 Services Section -->
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h1>Our 8 Retail Advisory Services</h1>
+                    <p>Filter by category to explore our complete suite of wealth management and planning services.</p>
+                </div>
+
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Services (8)</button>
+                    <button type="button" class="filter-btn" data-filter="portfolio">Portfolio Management</button>
+                    <button type="button" class="filter-btn" data-filter="instruments">Asset Classes</button>
+                    <button type="button" class="filter-btn" data-filter="retirement">Retirement Planning</button>
+                </div>
+
+                <div class="grid-4">
+                    <article class="card service-item" data-category="portfolio">
+                        <span class="pill-tag">Portfolio Management</span>
+                        <h3>1. Portfolio Construction</h3>
+                        <p>Custom multi-asset portfolio architecture tailored to your financial goals, liquidity needs, and behavioural risk profile.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="portfolio">
+                        <span class="pill-tag">Portfolio Management</span>
+                        <h3>2. Periodic Portfolio Review</h3>
+                        <p>Scheduled portfolio audits, asset-class drift correction, and disciplined rebalancing to maintain optimal alignment.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="instruments">
+                        <span class="pill-tag">Asset Classes</span>
+                        <h3>3. Mutual Funds</h3>
+                        <p>Research-driven selection across equity, debt, and hybrid mutual funds using statistical consistency and downside metrics.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="instruments">
+                        <span class="pill-tag">Asset Classes</span>
+                        <h3>4. Stocks</h3>
+                        <p>Fundamental equity selection focused on strong governance, durable moats, and sustainable long-term compounding.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="instruments">
+                        <span class="pill-tag">Asset Classes</span>
+                        <h3>5. Bonds</h3>
+                        <p>Curated government securities, PSU bonds, and high-rated corporate debt for capital safety and predictable fixed income.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="instruments">
+                        <span class="pill-tag">Asset Classes</span>
+                        <h3>6. REITs</h3>
+                        <p>Real Estate Investment Trusts enabling retail investors to earn regular rental distributions and commercial property growth.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="retirement">
+                        <span class="pill-tag">Retirement Planning</span>
+                        <h3>7. Pre-Retirement Planning</h3>
+                        <p>Structured wealth-accumulation roadmaps and inflation-adjusted investment strategies during your peak earning years.</p>
+                    </article>
+
+                    <article class="card service-item" data-category="retirement">
+                        <span class="pill-tag">Retirement Planning</span>
+                        <h3>8. Post-Retirement Planning</h3>
+                        <p>Capital preservation and steady cash-flow structuring for financial independence throughout retirement.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transparent AUM Fee Table -->
+        <section class="section-block section-tinted">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Transparent AUM Pricing Structure</h2>
+                    <p>Unified across all 8 services with clear alignment between advisor and retail investor.</p>
+                </div>
+
+                <table class="fee-table">
+                    <thead>
+                        <tr>
+                            <th>Fee Component</th>
+                            <th>Rate on Assets Under Management (AUM)</th>
+                            <th>Applicability &amp; Terms</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fixed Brokerage / Advisory Fee</strong></td>
+                            <td><strong>0.50%</strong> of AUM</td>
+                            <td>Fixed across all 8 services regardless of whether profit or loss is made.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Performance Profit-Share</strong></td>
+                            <td><strong>0.45%</strong> additional on AUM</td>
+                            <td>Charged on yearly profit (or once every 3 years) only when portfolio profit exceeds <strong>12%</strong>.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Interactive Monthly Compounding Simulator -->
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Monthly Investment Compounding Simulator</h2>
+                    <p>Estimate how disciplined monthly investing compounds over your chosen time horizon.</p>
+                </div>
+
+                <div class="centralbox widget-grid">
+                    <div class="widget-inputs">
+                        <div class="form-group">
+                            <label for="sip-amount">Monthly Investment Amount (Rs.)</label>
+                            <input type="number" id="sip-amount" min="500" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sip-years">Investment Horizon (Years)</label>
+                            <input type="number" id="sip-years" min="1" max="40" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sip-rate">Expected Annual Return (%)</label>
+                            <input type="number" id="sip-rate" min="1" max="30" required>
+                        </div>
+
+                        <button type="button" id="calc-sip-btn" class="btn btn-primary">Simulate Corpus Growth</button>
+                    </div>
+
+                    <div class="result-panel">
+                        <h3>Projected Wealth Summary</h3>
+                        <div class="result-row">
+                            <span>Total Principal Invested:</span>
+                            <strong id="sip-invested">Rs. 0</strong>
+                        </div>
+                        <div class="result-row">
+                            <span>Estimated Wealth Gained:</span>
+                            <strong id="sip-gain">Rs. 0</strong>
+                        </div>
+                        <div class="result-row result-highlight">
+                            <span>Projected Corpus Value:</span>
+                            <strong id="sip-total">Rs. 0</strong>
+                        </div>
+                        <p class="result-note">*Illustrative compounding estimate for educational planning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>iNvestwise Advising (iA)</h3>
+                    <p>Making sense of Money and Emotions. Research-driven wealth management and investment advisory for retail investors.</p>
+                </div>
+
+                <div>
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Kiran Prabhu DP</a></li>
+                        <li><a href="./services.html">Services &amp; Pricing</a></li>
+                        <li><a href="./contact.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Contact &amp; Office Hours</h3>
+                    <ul>
+                        <li>Phone / WhatsApp: <a href="tel:+919900194921">+91 9900194921</a></li>
+                        <li>Email: <a href="mailto:kiranprabhu.dp@gmail.com">kiranprabhu.dp@gmail.com</a></li>
+                        <li>Hours: Monday – Saturday, 10:00 AM – 5:00 PM</li>
+                        <li><a href="https://maps.app.goo.gl/NmTnGqF6LMi6KuwQ7?g_st=iw" target="_blank" rel="noopener">View NJ Wealth (Partner Company) on Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 iNvestwise Advising (iA). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

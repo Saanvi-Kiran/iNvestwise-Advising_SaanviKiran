@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Book Consultation | iNvestwise Advising (iA)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <p>
+                Call or WhatsApp: <a href="tel:+919900194921">+91 9900194921</a> |
+                Email: <a href="mailto:kiranprabhu.dp@gmail.com">kiranprabhu.dp@gmail.com</a>
+            </p>
+            <p>
+                <span id="office-status" class="status-badge">Hours: Mon–Sat, 10:00 AM – 5:00 PM</span>
+            </p>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="./index.html" class="brand-box">
+                <img src="./images/iNvestwise logo.jpeg" alt="iNvestwise Advising Logo" class="nav-logo">
+                <div class="brand-text">
+                    <span class="brand-name">iNvestwise Advising</span>
+                    <span class="brand-tagline">Making sense of Money and Emotions</span>
+                </div>
+            </a>
+
+            <button type="button" id="menu-toggle" class="menu-btn">Menu</button>
+
+            <nav id="nav-menu" class="nav-links">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Founder</a></li>
+                    <li><a href="./services.html">Services &amp; Fees</a></li>
+                    <li><a href="./contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h1>Book Your Consultation</h1>
+                    <p>Select your required advisory services below or reach out directly via phone, WhatsApp, or email.</p>
+                </div>
+
+                <div class="widget-grid">
+                    <!-- Consultation Inquiry Form -->
+                    <div class="centralbox">
+                        <h2>Consultation Request Form</h2>
+                        <form id="contact-form" action="mailto:kiranprabhu.dp@gmail.com" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <label for="client-name">Full Name *</label>
+                                <input type="text" id="client-name" name="Client_Name" minlength="2" maxlength="60" required>
+                                <p id="err-name" class="error-msg">Please enter your full name (minimum 2 characters).</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-email">Email Address *</label>
+                                <input type="email" id="client-email" name="Client_Email" required>
+                                <p id="err-email" class="error-msg">Please enter a valid email address.</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-phone">Phone / WhatsApp Number *</label>
+                                <input type="text" id="client-phone" name="Client_Phone" minlength="10" maxlength="15" required>
+                                <p id="err-phone" class="error-msg">Please enter a valid 10-digit phone number.</p>
+                            </div>
+
+                            <div class="form-group">
+                                <p class="group-label">Select One or More of Our 8 Services *</p>
+                                <div class="radio-grid">
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Portfolio Construction"> 1. Portfolio Construction</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Periodic Portfolio Review"> 2. Periodic Portfolio Review</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Mutual Funds"> 3. Mutual Funds</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Stocks"> 4. Stocks</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Bonds"> 5. Bonds</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="REITs"> 6. REITs</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Pre-Retirement Planning"> 7. Pre-Retirement Planning</label>
+                                    <label class="radio-card"><input type="checkbox" name="Selected_Services" value="Post-Retirement Planning"> 8. Post-Retirement Planning</label>
+                                </div>
+                                <p id="err-service" class="error-msg">Please select at least one advisory service.</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-notes">Investment Goal Summary (Optional)</label>
+                                <input type="text" id="client-notes" name="Goal_Summary" maxlength="150">
+                            </div>
+
+                            <button type="submit" id="submit-btn" class="btn btn-primary btn-block">Submit Inquiry</button>
+                        </form>
+
+                        <div id="form-feedback" class="success-panel"></div>
+                    </div>
+
+                    <!-- Direct Contact & Office Card -->
+                    <div class="card contact-info-card">
+                        <span class="pill-tag">Direct Channels</span>
+                        <h2>iNvestwise Advising (iA)</h2>
+                        <p>Connect directly with <strong>Kiran Prabhu DP</strong> during office hours for personalised retail investment guidance.</p>
+
+                        <ul class="contact-details">
+                            <li><strong>Phone / WhatsApp:</strong> <a href="tel:+919900194921">+91 9900194921</a></li>
+                            <li><strong>Email:</strong> <a href="mailto:kiranprabhu.dp@gmail.com">kiranprabhu.dp@gmail.com</a></li>
+                            <li><strong>Office Hours:</strong> Monday – Saturday, 10:00 AM – 5:00 PM</li>
+                            <li><strong>Partner Office:</strong> NJ Wealth (Partner Company)</li>
+                        </ul>
+
+                        <div class="direct-buttons">
+                            <a href="https://wa.me/919900194921" target="_blank" rel="noopener" class="btn btn-accent btn-block">Chat on WhatsApp</a>
+                            <a href="tel:+919900194921" class="btn btn-primary btn-block">Call +91 9900194921</a>
+                            <a href="https://maps.app.goo.gl/NmTnGqF6LMi6KuwQ7?g_st=iw" target="_blank" rel="noopener" class="btn btn-outline btn-block">View NJ Wealth (Partner Company) on Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>iNvestwise Advising (iA)</h3>
+                    <p>Making sense of Money and Emotions. Research-driven wealth management and investment advisory for retail investors.</p>
+                </div>
+
+                <div>
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About Kiran Prabhu DP</a></li>
+                        <li><a href="./services.html">Services &amp; Pricing</a></li>
+                        <li><a href="./contact.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Contact &amp; Office Hours</h3>
+                    <ul>
+                        <li>Phone / WhatsApp: <a href="tel:+919900194921">+91 9900194921</a></li>
+                        <li>Email: <a href="mailto:kiranprabhu.dp@gmail.com">kiranprabhu.dp@gmail.com</a></li>
+                        <li>Hours: Monday – Saturday, 10:00 AM – 5:00 PM</li>
+                        <li><a href="https://maps.app.goo.gl/NmTnGqF6LMi6KuwQ7?g_st=iw" target="_blank" rel="noopener">View NJ Wealth (Partner Company) on Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2026 iNvestwise Advising (iA). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
